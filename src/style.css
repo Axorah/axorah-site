@@ -177,7 +177,7 @@ body { background: #0a0a09; }
 .ax-foot-signline { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; border-top: 1px solid var(--ax-line); padding-top: 18px; }
 .ax-foot-signline-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 26px; line-height: 1; color: var(--ax-text); }
 .ax-foot-signline-role { font-size: 10px; letter-spacing: .22em; text-transform: uppercase; color: var(--ax-gold); }
-.ax-root[dir="rtl"] .ax-foot-signline { justify-content: flex-start; }
+.ax-root[dir="rtl"] .ax-foot-signline { flex-direction: row-reverse; justify-content: flex-start; }
 @media (max-width: 600px) {
   .ax-foot-signline { gap: 9px; }
   .ax-foot-signline-name { font-size: 22px; }
