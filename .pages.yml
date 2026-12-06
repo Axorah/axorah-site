@@ -355,6 +355,10 @@ content:
     type: collection
     path: content/projects
     format: json
+    # Name new project files after the "Web address name" field, so a project
+    # called kitchen-villa becomes content/projects/kitchen-villa.json and its
+    # web address is /projects/kitchen-villa (not the default dated filename).
+    filename: '{primary}.json'
     view:
       primary: name
       fields: [name, order, type]
