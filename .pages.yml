@@ -13,6 +13,18 @@ content:
     format: json
     fields:
       - { name: descriptor_en, label: "Small line above the headline (English only)", type: string }
+      - name: founder_name
+        label: "Founder name at the end of the page (shown in Latin letters in both languages)"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: founder_title
+        label: "Founder title beside the name"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
       - name: nav
         label: "Menu names"
         type: object

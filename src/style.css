@@ -172,3 +172,13 @@ body { background: #0a0a09; }
 .ax-root[dir="ltr"] .ax-service h3 { font-size: 31px; }
 .ax-root[dir="ltr"] .ax-num { font-size: 24px; }
 .ax-root[dir="ltr"] .ax-step-n { font-size: 16px; }
+
+/* Founder signature line at the end of the page: name in the serif, role in small gold caps beside it. */
+.ax-foot-signline { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; border-top: 1px solid var(--ax-line); padding-top: 18px; }
+.ax-foot-signline-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 26px; line-height: 1; color: var(--ax-text); }
+.ax-foot-signline-role { font-size: 10px; letter-spacing: .22em; text-transform: uppercase; color: var(--ax-gold); }
+.ax-root[dir="rtl"] .ax-foot-signline { justify-content: flex-start; }
+@media (max-width: 600px) {
+  .ax-foot-signline { gap: 9px; }
+  .ax-foot-signline-name { font-size: 22px; }
+}

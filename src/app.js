@@ -31,6 +31,7 @@ function footer() {
       <a href="${l.wa}" target="_blank" rel="noopener noreferrer" dir="ltr">WhatsApp ${esc(s.phone_shown)}</a>
       <a href="${l.mail}" dir="ltr">${esc(s.email)}</a>
       <a href="${l.ig}" target="_blank" rel="noopener noreferrer" dir="ltr">Instagram @${esc(s.instagram)}</a></div>
+    <div class="ax-foot-signline" dir="ltr"><span class="ax-foot-signline-name">${esc((S.ui.founder_name || {}).en || '')}</span><span class="ax-foot-signline-role">${esc(t(S.ui.founder_title))}</span></div>
     <div class="ax-muted ax-small">© ${new Date().getFullYear()} ${esc(t(S.ui.rights))}</div>
   </footer>`;
 }

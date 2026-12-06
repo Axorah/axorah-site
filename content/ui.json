@@ -1,5 +1,13 @@
 {
   "descriptor_en": "Architecture · Interior · 3D Design",
+  "founder_name": {
+    "en": "Madona Ezzat",
+    "ar": "Madona Ezzat"
+  },
+  "founder_title": {
+    "en": "Founder & CEO",
+    "ar": "المؤسِّسة والرئيسة التنفيذية"
+  },
   "nav": {
     "home": {
       "en": "Home",
