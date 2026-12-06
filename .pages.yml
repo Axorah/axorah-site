@@ -1,0 +1,418 @@
+# Pages CMS configuration for the AXORAH site.
+# Text lives in content/*.json. Images live in public/images.
+media:
+  input: public/images
+  output: /images
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: site-text
+    label: "Site text: menu, buttons, headline, footer"
+    type: file
+    path: content/ui.json
+    format: json
+    fields:
+      - { name: descriptor_en, label: "Small line above the headline (English only)", type: string }
+      - name: nav
+        label: "Menu names"
+        type: object
+        fields:
+          - name: home
+            label: "Home"
+            type: object
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+          - name: projects
+            label: "Projects"
+            type: object
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+          - name: services
+            label: "Services"
+            type: object
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+          - name: about
+            label: "About"
+            type: object
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+          - name: contact
+            label: "Contact"
+            type: object
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+      - name: language_button
+        label: "Language button text (shows the other language)"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: brand_tagline
+        label: "Tagline (hero headline and footer)"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: hero_lead
+        label: "Intro line under the headline"
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+      - name: view_projects_button
+        label: "Button: view projects"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: start_brief_button
+        label: "Button: start a brief"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: viz_tag
+        label: "Tag: 3D visualisation"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: concept_tag
+        label: "Tag: concept visualisation"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: viz_note
+        label: "Note: all work is visualisation"
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+      - name: more_soon
+        label: "Text: more projects coming soon"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: back_to_projects
+        label: "Link: back to projects"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: next_project
+        label: "Label: next project"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: location
+        label: "Footer location"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: rights
+        label: "Footer rights line"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+  - name: home
+    label: "Home page: our approach section"
+    type: file
+    path: content/home.json
+    format: json
+    fields:
+      - name: statement_label
+        label: "Section label"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: statement
+        label: "Approach statement"
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+      - name: selected_title
+        label: "Selected work title"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: all_projects_link
+        label: "All projects link"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+  - name: process
+    label: "How we work (4 steps)"
+    type: file
+    path: content/process.json
+    format: json
+    fields:
+      - name: title
+        label: "Section title"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: steps
+        label: "Steps"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Step title"
+            type: object
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+          - name: text
+            label: "Step text"
+            type: object
+            fields:
+              - { name: en, label: English, type: text }
+              - { name: ar, label: Arabic, type: text }
+  - name: cta
+    label: "Call to action band"
+    type: file
+    path: content/cta.json
+    format: json
+    fields:
+      - name: title
+        label: "Title"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: text
+        label: "Text"
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+  - name: services
+    label: "Services page"
+    type: file
+    path: content/services.json
+    format: json
+    fields:
+      - name: services
+        label: "Services"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Service title"
+            type: object
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+          - name: text
+            label: "Service text"
+            type: object
+            fields:
+              - { name: en, label: English, type: text }
+              - { name: ar, label: Arabic, type: text }
+          - name: items
+            label: "Bullet points"
+            type: object
+            list: true
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+  - name: about
+    label: "About page"
+    type: file
+    path: content/about.json
+    format: json
+    fields:
+      - name: title
+        label: "Page title"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: paragraph_1
+        label: "First paragraph"
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+      - name: paragraph_2
+        label: "Second paragraph"
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+      - name: values_title
+        label: "Values title"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: values
+        label: "What guides the work"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Title"
+            type: object
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+          - name: text
+            label: "Text"
+            type: object
+            fields:
+              - { name: en, label: English, type: text }
+              - { name: ar, label: Arabic, type: text }
+  - name: contact
+    label: "Contact page text"
+    type: file
+    path: content/contact.json
+    format: json
+    fields:
+      - name: title
+        label: "Page title"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: lead
+        label: "Intro line"
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+      - name: brief_title
+        label: "Brief checklist title"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: brief_items
+        label: "Brief checklist items"
+        type: object
+        list: true
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: reach_title
+        label: "Reach us title"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: phone_label
+        label: "Phone label"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: email_label
+        label: "Email label"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: whatsapp_button
+        label: "WhatsApp button"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: email_button
+        label: "Email button"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+  - name: settings
+    label: "Contact details and Instagram"
+    type: file
+    path: content/settings.json
+    format: json
+    fields:
+      - { name: phone_shown, label: "Phone number as shown (e.g. 01205211386)", type: string }
+      - { name: whatsapp_number, label: "WhatsApp number, digits only with country code (e.g. 201205211386)", type: string }
+      - { name: email, label: "Email address", type: string }
+      - { name: instagram, label: "Instagram handle without @", type: string }
+  - name: projects
+    label: "Projects"
+    type: collection
+    path: content/projects
+    format: json
+    view:
+      primary: name
+      fields: [name, order, type]
+      sort: [order]
+      default:
+        sort: order
+    fields:
+      - { name: name, label: "Web address name (lowercase, no spaces, e.g. kitchen-villa)", type: string, required: true }
+      - { name: order, label: "Order on the site (1 shows first)", type: number }
+      - name: title
+        label: "Title"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: category
+        label: "Category (e.g. Residential interior · Modern luxury)"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - { name: year, label: "Year (optional)", type: string }
+      - name: type
+        label: "Type"
+        type: select
+        options:
+          values:
+            - { value: visualisation, label: "3D visualisation" }
+            - { value: concept, label: "Concept visualisation" }
+      - name: description
+        label: "Description"
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+      - { name: cover, label: "Cover image", type: image, required: true }
+      - name: cover_alt
+        label: "Cover image description (for accessibility)"
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: gallery
+        label: "Gallery images"
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Image, type: image }
+          - name: alt
+            label: "Image description"
+            type: object
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+          - name: caption
+            label: "Caption"
+            type: object
+            fields:
+              - { name: en, label: English, type: string }
+              - { name: ar, label: Arabic, type: string }
+          - { name: wide, label: "Show wide (full width)", type: boolean }

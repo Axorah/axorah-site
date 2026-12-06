@@ -1,0 +1,24 @@
+{
+  "name": "lounge",
+  "order": 2,
+  "title": {
+    "en": "Lounge",
+    "ar": "الصالة"
+  },
+  "category": {
+    "en": "Interior concept · Reception and living",
+    "ar": "فكرة تصميم داخلي · استقبال ومعيشة"
+  },
+  "year": "",
+  "type": "concept",
+  "description": {
+    "en": "A concept for a generous lounge: a veined stone feature wall, fluted timber panels with lit niches, soft boucle seating and brass details. A concept visualisation only.",
+    "ar": "فكرة لصالة واسعة: جدار حجري بعروق واضحة وألواح خشب مخدد مع فتحات مضاءة ومقاعد ناعمة وتفاصيل نحاسية. تصور تصميمي فقط."
+  },
+  "cover": "/images/lounge.jpg",
+  "cover_alt": {
+    "en": "Concept visualisation of a lounge with a marble feature wall, cream sofa and brass coffee table",
+    "ar": "تصور تصميمي لصالة بجدار رخامي وكنبة كريمي وترابيزة نحاسية"
+  },
+  "gallery": []
+}

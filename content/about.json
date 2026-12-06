@@ -1,0 +1,50 @@
+{
+  "title": {
+    "en": "About",
+    "ar": "من نحن"
+  },
+  "paragraph_1": {
+    "en": "AXORAH is an architecture, interior and 3D design brand. We believe a space should feel calm, work hard and look the way you imagined it.",
+    "ar": "AXORAH علامة للتصميم المعماري والداخلي والثلاثي الأبعاد. نؤمن أن المساحة يجب أن تكون هادئة وعملية وتبدو كما تخيلتها."
+  },
+  "paragraph_2": {
+    "en": "We work in warm materials, soft light and clean lines, and we show every idea in 3D first so choices are easy to make.",
+    "ar": "نعمل بخامات دافئة وإضاءة ناعمة وخطوط نظيفة، ونعرض كل فكرة ثلاثية الأبعاد أولا لتسهيل القرار."
+  },
+  "values_title": {
+    "en": "What guides the work",
+    "ar": "ما يوجّه عملنا"
+  },
+  "values": [
+    {
+      "title": {
+        "en": "Light first",
+        "ar": "الضوء أولا"
+      },
+      "text": {
+        "en": "Rooms are planned around how light moves through them.",
+        "ar": "نخطط الغرف حول حركة الضوء فيها."
+      }
+    },
+    {
+      "title": {
+        "en": "Honest materials",
+        "ar": "خامات صادقة"
+      },
+      "text": {
+        "en": "Every finish is named and chosen for a reason.",
+        "ar": "لكل تشطيب اسم واختيار مقصود."
+      }
+    },
+    {
+      "title": {
+        "en": "See it first",
+        "ar": "شاهده أولا"
+      },
+      "text": {
+        "en": "Visualisation before decisions, not after.",
+        "ar": "التصور قبل القرارات لا بعدها."
+      }
+    }
+  ]
+}

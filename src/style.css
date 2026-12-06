@@ -1,0 +1,174 @@
+/* Self-hosted open-licence fonts (SIL Open Font License 1.1), latin subset.
+   Cormorant Garamond stands in for the brand serif, Inter for the brand grotesque.
+   Arabic keeps the system Arabic faces below, since neither font covers it. */
+@font-face { font-family: "Cormorant Garamond"; src: url("/fonts/cormorant-garamond.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("/fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: #0a0a09; }
+.ax-root { --ax-bg: #0a0a09; --ax-bg2: #121110; --ax-gold: #c4a971; --ax-gold-d: #8f7a4f; --ax-text: #e9e3d8; --ax-mute: #9a9387; --ax-paper: #f1ebdf; --ax-ink: #1c1a17; --ax-line: rgba(196,169,113,.28);
+  background: var(--ax-bg); color: var(--ax-text); font-family: "Inter", -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 16px; line-height: 1.65; font-weight: 350; min-height: 100vh; overflow-x: hidden; }
+.ax-root[dir="rtl"] { font-family: "Inter", "Segoe UI", Tahoma, "Noto Naskh Arabic", "Noto Sans Arabic", Arial, sans-serif; line-height: 1.85; }
+.ax-root * { box-sizing: border-box; }
+.ax-root a { color: inherit; text-decoration: none; }
+.ax-root img { display: block; max-width: 100%; }
+.ax-root h1, .ax-root h2, .ax-root h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; margin: 0; letter-spacing: .01em; color: var(--ax-text); }
+.ax-root[dir="rtl"] h1, .ax-root[dir="rtl"] h2, .ax-root[dir="rtl"] h3 { font-family: "Inter", "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif; font-weight: 600; letter-spacing: 0; }
+.ax-header { display: flex; align-items: center; gap: 24px; padding: 14px 24px; border-bottom: 1px solid var(--ax-line); flex-wrap: wrap; }
+.ax-brand { display: flex; align-items: center; gap: 12px; }
+.ax-brand-mark { width: 52px; height: 56px; object-fit: cover; }
+.ax-brand-word { font-family: "Cormorant Garamond", Georgia, serif; letter-spacing: .34em; color: var(--ax-gold); font-size: 19px; }
+.ax-nav { display: flex; gap: 26px; margin-inline-start: auto; flex-wrap: wrap; }
+.ax-nav a { color: var(--ax-mute); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; padding: 8px 0; border-bottom: 1px solid transparent; }
+.ax-root[dir="rtl"] .ax-nav a { letter-spacing: 0; font-size: 15px; text-transform: none; }
+.ax-nav a[aria-current="page"], .ax-nav a:hover { color: var(--ax-gold); border-bottom-color: var(--ax-gold); }
+.ax-lang { background: none; color: var(--ax-gold); border: 1px solid var(--ax-line); padding: 8px 16px; min-height: 44px; cursor: pointer; font: inherit; font-size: 14px; border-radius: 2px; }
+.ax-lang:hover { border-color: var(--ax-gold); }
+.ax-hero { position: relative; min-height: 560px; display: flex; align-items: flex-end; overflow: hidden; }
+.ax-hero-img { position: absolute; inset: 0; }
+.ax-hero-img img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; opacity: .55; }
+.ax-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,9,.25) 0%, rgba(10,10,9,.92) 100%); }
+.ax-hero-copy { position: relative; z-index: 1; padding: 120px 24px 56px; max-width: 760px; }
+.ax-hero h1 { font-size: clamp(40px, 8vw, 84px); line-height: 1.05; color: var(--ax-text); margin: 14px 0 18px; }
+.ax-hero p { font-size: 18px; color: #d3ccbf; max-width: 520px; margin: 0 0 28px; }
+.ax-eyebrow { color: var(--ax-gold); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; }
+.ax-root[dir="rtl"] .ax-eyebrow { letter-spacing: 0; font-size: 14px; text-transform: none; }
+.ax-eyebrow-dark { color: var(--ax-gold); }
+.ax-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.ax-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; background: var(--ax-gold); color: #14110c !important; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; border: 1px solid var(--ax-gold); cursor: pointer; font-weight: 500; }
+.ax-root[dir="rtl"] .ax-btn { letter-spacing: 0; font-size: 15px; text-transform: none; }
+.ax-btn:hover { background: #d6bd85; }
+.ax-btn-ghost { background: transparent; color: var(--ax-gold) !important; }
+.ax-btn-ghost:hover { background: rgba(196,169,113,.12); }
+.ax-light { background: var(--ax-bg); color: var(--ax-gold); padding: 72px 24px; border-top: 1px solid var(--ax-line); border-bottom: 1px solid var(--ax-line); }
+.ax-statement { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(22px, 3.4vw, 36px); line-height: 1.35; max-width: 880px; margin: 18px 0 0; color: var(--ax-gold); }
+.ax-root[dir="rtl"] .ax-statement { font-family: "Inter", "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif; line-height: 1.8; font-weight: 500; }
+.ax-statement-sm { font-size: clamp(19px, 2.4vw, 26px); margin-top: 0; }
+.ax-body-dark { max-width: 640px; color: var(--ax-gold); margin: 24px 0 0; font-size: 17px; }
+.ax-note { color: var(--ax-mute); font-size: 13px; margin: 28px 0 0; max-width: 640px; }
+.ax-note-dark { color: #d8c9a6; font-size: 14px; }
+.ax-section { padding: 64px 24px; }
+.ax-row-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 28px; }
+.ax-link { color: var(--ax-gold); font-size: 13px; letter-spacing: .1em; }
+.ax-link:hover { text-decoration: underline; }
+.ax-grid { display: grid; grid-template-columns: 1fr; gap: 28px; margin-top: 24px; }
+.ax-row-head + .ax-grid { margin-top: 0; }
+.ax-card { display: block; }
+.ax-card-img { aspect-ratio: 4 / 3; overflow: hidden; background: var(--ax-bg2); }
+.ax-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.ax-card:hover .ax-card-img img { transform: scale(1.03); }
+.ax-card-meta { display: flex; gap: 16px; padding-top: 14px; }
+.ax-num { font-family: "Cormorant Garamond", Georgia, serif; color: var(--ax-gold); font-size: 22px; line-height: 1.2; }
+.ax-card h3 { font-size: 24px; }
+.ax-muted { color: var(--ax-mute); }
+.ax-small { font-size: 13px; }
+.ax-tag { display: inline-block; margin-top: 8px; border: 1px solid var(--ax-line); color: var(--ax-gold); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding: 3px 10px; }
+.ax-root[dir="rtl"] .ax-tag { letter-spacing: 0; font-size: 12px; text-transform: none; }
+.ax-card-empty { grid-column: 1 / -1; height: 140px; border: 1px dashed var(--ax-line); display: flex; align-items: center; justify-content: center; color: var(--ax-mute); font-size: 14px; letter-spacing: .08em; text-align: center; padding: 16px; }
+.ax-steps { display: grid; grid-template-columns: 1fr; gap: 0; margin-top: 28px; border-top: 1px solid var(--ax-line); }
+.ax-step { padding: 24px 0; border-bottom: 1px solid var(--ax-line); }
+.ax-step-n { font-family: "Cormorant Garamond", Georgia, serif; color: var(--ax-gold); font-size: 15px; letter-spacing: .15em; margin-bottom: 8px; }
+.ax-step h3 { font-size: 24px; margin-bottom: 8px; }
+.ax-step p, .ax-service p { color: #bdb6a9; margin: 0; max-width: 460px; }
+.ax-cta { text-align: center; padding: 88px 24px; border-top: 1px solid var(--ax-line); background: var(--ax-bg2); }
+.ax-cta h2 { font-size: clamp(28px, 5vw, 44px); margin-bottom: 10px; }
+.ax-cta p { color: var(--ax-mute); margin: 0 0 28px; }
+.ax-pagehead { padding: 56px 24px 8px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.ax-pagehead h1 { font-size: clamp(36px, 7vw, 64px); line-height: 1.1; }
+.ax-pagehead p { color: var(--ax-mute); margin: 0; max-width: 620px; }
+.ax-project-hero { padding: 28px 24px 40px; }
+.ax-project-hero img { width: 100%; max-height: 720px; object-fit: cover; }
+.ax-gallery { display: grid; grid-template-columns: 1fr; gap: 28px; }
+.ax-gallery figure { margin: 0; }
+.ax-gallery img { width: 100%; height: auto; }
+.ax-gallery figcaption { color: var(--ax-mute); font-size: 13px; letter-spacing: .1em; padding-top: 10px; }
+.ax-next { border-top: 1px solid var(--ax-line); }
+.ax-next-link { display: inline-block; margin-top: 12px; font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(28px, 5vw, 48px); color: var(--ax-text); }
+.ax-root[dir="rtl"] .ax-next-link { font-family: "Inter", "Segoe UI", Tahoma, Arial, sans-serif; font-weight: 600; }
+.ax-next-link:hover { color: var(--ax-gold); }
+.ax-services { display: grid; grid-template-columns: 1fr; gap: 0; border-top: 1px solid var(--ax-line); }
+.ax-service { padding: 32px 0; border-bottom: 1px solid var(--ax-line); }
+.ax-service h3 { font-size: 28px; margin-bottom: 10px; }
+.ax-service ul { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.ax-service li { border: 1px solid var(--ax-line); color: var(--ax-gold); font-size: 13px; padding: 4px 12px; }
+.ax-two { display: grid; grid-template-columns: 1fr; gap: 48px; }
+.ax-brief { margin: 20px 0 0; padding-inline-start: 22px; color: #cfc8ba; }
+.ax-brief li { padding: 6px 0; }
+.ax-facts { margin: 20px 0 28px; }
+.ax-facts div { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--ax-line); flex-wrap: wrap; }
+.ax-facts dt { color: var(--ax-mute); }
+.ax-facts dd { margin: 0; }
+.ax-facts a { color: var(--ax-gold); }
+.ax-placeholder { color: var(--ax-mute); font-style: italic; }
+.ax-footer { border-top: 1px solid var(--ax-line); padding: 40px 24px; display: flex; flex-direction: column; gap: 18px; }
+.ax-footer-top { display: flex; align-items: center; gap: 16px; }
+.ax-footer-mark { width: 52px; height: 56px; object-fit: cover; }
+.ax-footer-row { display: flex; gap: 10px 24px; flex-wrap: wrap; justify-content: space-between; color: #bdb6a9; font-size: 14px; }
+.ax-footer-row a { color: var(--ax-gold); }
+@media (min-width: 768px) {
+  .ax-header, .ax-section, .ax-footer, .ax-pagehead, .ax-project-hero, .ax-light, .ax-hero-copy { padding-inline: 56px; }
+  .ax-grid { grid-template-columns: 1fr 1fr; }
+  .ax-steps { grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--ax-line); }
+  .ax-step { border-bottom: 0; padding: 28px 24px 8px 0; }
+  .ax-root[dir="rtl"] .ax-step { padding: 28px 0 8px 24px; }
+  .ax-steps:has(> .ax-step:nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); }
+  .ax-services { grid-template-columns: repeat(3, 1fr); gap: 40px; border-top: 0; }
+  .ax-service { border: 1px solid var(--ax-line); padding: 32px 28px; }
+  .ax-gallery { grid-template-columns: 1fr 1fr; }
+  .ax-gallery figure.is-wide { grid-column: 1 / -1; }
+  .ax-two { grid-template-columns: 1fr 1fr; }
+  .ax-hero { min-height: 680px; }
+}
+@media (max-width: 480px) {
+  .ax-header { gap: 10px 12px; padding: 12px 16px; }
+  .ax-nav { order: 3; width: 100%; margin: 0; gap: 4px; justify-content: space-between; flex-wrap: nowrap; }
+  .ax-nav a { font-size: 11px; letter-spacing: .06em; }
+  .ax-root[dir="rtl"] .ax-nav a { font-size: 13px; }
+  .ax-lang { margin-inline-start: auto; }
+  .ax-brand-word { letter-spacing: .28em; font-size: 16px; }
+  .ax-hero-copy, .ax-section, .ax-light, .ax-footer, .ax-pagehead, .ax-project-hero { padding-inline: 20px; }
+  .ax-hero { min-height: 520px; }
+}
+.ax-root[dir="rtl"] .ax-hero .ax-eyebrow { text-align: right; }
+
+.ax-hero-A .ax-hero-img img, .ax-hero-C .ax-hero-img img { opacity: 1; }
+.ax-hero-A::before { content: ""; position: absolute; inset: 0; z-index: 1; background: radial-gradient(ellipse at 50% 40%, rgba(196,169,113,.22) 0%, rgba(196,169,113,0) 60%), radial-gradient(ellipse at center, rgba(0,0,0,0) 35%, rgba(10,8,4,.75) 100%); }
+.ax-hero-C .ax-hero-img img { opacity: .9; }
+.ax-hero-B .ax-lines { position: absolute; inset: 0; opacity: .55; background-image: repeating-linear-gradient(90deg, rgba(196,169,113,.10) 0 1px, transparent 1px 96px), repeating-linear-gradient(0deg, rgba(196,169,113,.07) 0 1px, transparent 1px 96px), linear-gradient(115deg, transparent 49.8%, rgba(196,169,113,.14) 50%, transparent 50.2%), linear-gradient(65deg, transparent 49.8%, rgba(196,169,113,.10) 50%, transparent 50.2%); }
+.ax-hero-B::after { background: linear-gradient(180deg, rgba(10,10,9,0) 40%, rgba(10,10,9,.7) 100%); }
+
+.ax-hero-C::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(10,10,9,.78) 0%, rgba(10,10,9,.35) 100%); }
+
+.ax-hero-B .ax-hero-img { background: linear-gradient(180deg, #14130f 0%, #0b0b0a 100%); }
+.ax-hero-B .ax-wordmark { position: absolute; left: 50%; top: 14%; transform: translateX(-50%); font-family: var(--ax-serif, inherit); font-size: clamp(64px, 20.5vw, 250px); letter-spacing: .06em; line-height: 1; white-space: nowrap; color: rgba(196,169,113,.17); user-select: none; }
+
+.ax-hero-B .ax-wall { position: absolute; left: 0; right: 0; top: 4%; display: flex; flex-direction: column; align-items: center; }
+.ax-hero-B .ax-wall-row { font-size: clamp(54px, 17vw, 190px); letter-spacing: .06em; line-height: 1.02; white-space: nowrap; color: rgba(196,169,113,.15); user-select: none; }
+.ax-hero-B .ax-wall-r0, .ax-hero-B .ax-wall-r4 { color: rgba(196,169,113,.07); }
+.ax-hero-B .ax-wall-r1, .ax-hero-B .ax-wall-r3 { color: rgba(196,169,113,.11); }
+.ax-hero-B .ax-hero-img img.ax-hero-mark { position: absolute; height: auto; object-fit: contain; mix-blend-mode: lighten; }
+.ax-hero-B .ax-hero-img img.ax-mark-big { width: min(300px, 62vw); inset-inline-end: 3%; top: 6%; opacity: .6; filter: brightness(.85) saturate(.9); }
+.ax-hero-B .ax-hero-img img.ax-mark-small { width: 64px; right: 24px; top: 20px; opacity: .85; filter: brightness(.9); }
+.ax-hero-B .ax-band { position: absolute; left: 0; right: 0; bottom: 0; height: 42%; -webkit-mask-image: linear-gradient(0deg, #000 0%, rgba(0,0,0,.55) 55%, transparent 100%); mask-image: linear-gradient(0deg, #000 0%, rgba(0,0,0,.55) 55%, transparent 100%); }
+.ax-hero-B .ax-band img { width: 100%; height: 100%; object-fit: cover; opacity: .5; }
+.ax-hero-B .ax-lines-strong { opacity: 1; }
+.ax-hero-B .ax-hair { position: absolute; background: rgba(196,169,113,.38); }
+.ax-hero-B .ax-hair-a { left: 24px; right: 24px; top: 38%; height: 1px; }
+.ax-hero-B .ax-hair-b { left: 24px; top: 0; bottom: 0; width: 1px; }
+.ax-hero-B .ax-hero-img img.ax-mark-big { width: min(160px, 40vw); inset-inline-end: 6%; top: 0; }
+.ax-hero-B .ax-wall-row { font-size: clamp(54px, 15vw, 170px); }
+.ax-hero-B .ax-wall-r0 { color: rgba(196,169,113,.12); } .ax-hero-B .ax-wall-r1 { color: rgba(196,169,113,.10); } .ax-hero-B .ax-wall-r2 { color: rgba(196,169,113,.075); } .ax-hero-B .ax-wall-r3 { color: rgba(196,169,113,.05); } .ax-hero-B .ax-wall-r4 { color: rgba(196,169,113,.03); }
+.ax-hero-B .ax-band img { opacity: .9; }
+.ax-hero-B .ax-hair-a { top: 16%; }
+
+/* Latin display type is set a little larger than the original sizes so Cormorant Garamond
+   fills the same space the brand serif did. Arabic keeps the original sizes. */
+.ax-root[dir="ltr"] .ax-hero h1 { font-size: clamp(44px, 8.8vw, 92px); }
+.ax-root[dir="ltr"] .ax-pagehead h1 { font-size: clamp(40px, 7.7vw, 70px); }
+.ax-root[dir="ltr"] .ax-cta h2 { font-size: clamp(31px, 5.5vw, 48px); }
+.ax-root[dir="ltr"] .ax-statement { font-size: clamp(24px, 3.7vw, 40px); }
+.ax-root[dir="ltr"] .ax-statement-sm { font-size: clamp(21px, 2.6vw, 29px); }
+.ax-root[dir="ltr"] .ax-next-link { font-size: clamp(31px, 5.5vw, 53px); }
+.ax-root[dir="ltr"] .ax-card h3, .ax-root[dir="ltr"] .ax-step h3 { font-size: 26px; }
+.ax-root[dir="ltr"] .ax-service h3 { font-size: 31px; }
+.ax-root[dir="ltr"] .ax-num { font-size: 24px; }
+.ax-root[dir="ltr"] .ax-step-n { font-size: 16px; }

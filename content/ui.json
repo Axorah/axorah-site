@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": {
+      "en": "Home",
+      "ar": "الرئيسية"
+    },
+    "projects": {
+      "en": "Projects",
+      "ar": "المشاريع"
+    },
+    "services": {
+      "en": "Services",
+      "ar": "الخدمات"
+    },
+    "about": {
+      "en": "About",
+      "ar": "من نحن"
+    },
+    "contact": {
+      "en": "Contact",
+      "ar": "تواصل"
+    }
+  },
+  "language_button": {
+    "en": "عربي",
+    "ar": "English"
+  },
+  "brand_tagline": {
+    "en": "Redefining Spaces.",
+    "ar": "نعيد تعريف المساحات."
+  },
+  "descriptor_en": "Architecture · Interior · 3D Design",
+  "hero_lead": {
+    "en": "Calm, considered interiors, drawn and visualised before anything is built.",
+    "ar": "تصاميم داخلية هادئة ومدروسة، نرسمها ونعرضها بصريا قبل أن يبدأ أي تنفيذ."
+  },
+  "view_projects_button": {
+    "en": "View projects",
+    "ar": "شاهد المشاريع"
+  },
+  "start_brief_button": {
+    "en": "Start a brief",
+    "ar": "ابدأ طلبك"
+  },
+  "viz_tag": {
+    "en": "3D visualisation",
+    "ar": "تصور ثلاثي الأبعاد"
+  },
+  "concept_tag": {
+    "en": "Concept visualisation",
+    "ar": "تصور تصميمي"
+  },
+  "viz_note": {
+    "en": "All work shown on this site is 3D visualisation and concept design. None of it is a completed built project.",
+    "ar": "كل الأعمال المعروضة في هذا الموقع تصورات ثلاثية الأبعاد وتصاميم مفاهيمية، وليست مشاريع منفذة."
+  },
+  "more_soon": {
+    "en": "More projects coming soon",
+    "ar": "مشاريع أخرى قريبا"
+  },
+  "back_to_projects": {
+    "en": "Back to projects",
+    "ar": "الرجوع للمشاريع"
+  },
+  "next_project": {
+    "en": "Next project",
+    "ar": "المشروع التالي"
+  },
+  "location": {
+    "en": "Alexandria, Egypt",
+    "ar": "الإسكندرية، مصر"
+  },
+  "rights": {
+    "en": "AXORAH. All rights reserved.",
+    "ar": "AXORAH. جميع الحقوق محفوظة."
+  }
+}

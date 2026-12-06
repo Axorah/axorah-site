@@ -1,0 +1,49 @@
+{
+  "name": "bathroom",
+  "order": 1,
+  "title": {
+    "en": "Bathroom",
+    "ar": "الحمام"
+  },
+  "category": {
+    "en": "Residential interior · Modern luxury",
+    "ar": "تصميم داخلي سكني · فخامة عصرية"
+  },
+  "year": "",
+  "type": "visualisation",
+  "description": {
+    "en": "A warm, contemporary bathroom built around a dark stone feature wall, backlit mirrors and a fluted wood vanity. Shown here as a 3D visualisation with its material board.",
+    "ar": "حمام عصري دافئ مبني حول جدار حجري داكن ومرايا بإضاءة خلفية وخزانة خشب مخدد. معروض هنا كتصور ثلاثي الأبعاد مع لوحة الخامات."
+  },
+  "cover": "/images/bath-render.jpg",
+  "cover_alt": {
+    "en": "3D visualisation of a bathroom with a dark stone feature wall, backlit arched mirrors and a fluted wood vanity",
+    "ar": "تصور ثلاثي الأبعاد لحمام بجدار حجري داكن ومرايا مقوسة بإضاءة خلفية وخزانة خشب مخدد"
+  },
+  "gallery": [
+    {
+      "image": "/images/bath-board.jpg",
+      "alt": {
+        "en": "Bathroom material board with named finishes and fixtures",
+        "ar": "لوحة خامات الحمام بأسماء التشطيبات والتركيبات"
+      },
+      "caption": {
+        "en": "Material board",
+        "ar": "لوحة الخامات"
+      },
+      "wide": false
+    },
+    {
+      "image": "/images/bath-cover.jpg",
+      "alt": {
+        "en": "Bathroom presentation cover, Modern Luxury",
+        "ar": "غلاف عرض الحمام، فخامة عصرية"
+      },
+      "caption": {
+        "en": "Presentation cover",
+        "ar": "غلاف العرض"
+      },
+      "wide": true
+    }
+  ]
+}

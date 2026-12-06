@@ -1,0 +1,56 @@
+{
+  "title": {
+    "en": "Contact",
+    "ar": "تواصل"
+  },
+  "lead": {
+    "en": "Tell us about your space. A few lines are enough to begin.",
+    "ar": "أخبرنا عن مساحتك. بضعة أسطر تكفي للبدء."
+  },
+  "brief_title": {
+    "en": "What to include in your brief",
+    "ar": "ما الذي تتضمنه رسالتك"
+  },
+  "brief_items": [
+    {
+      "en": "The type of space and its rough size",
+      "ar": "نوع المساحة ومساحتها التقريبية"
+    },
+    {
+      "en": "Where it is",
+      "ar": "مكانها"
+    },
+    {
+      "en": "Your style, colours and references",
+      "ar": "الطراز والألوان والمراجع المفضلة"
+    },
+    {
+      "en": "What you would like us to design",
+      "ar": "ما المطلوب تصميمه"
+    },
+    {
+      "en": "Your timeline",
+      "ar": "الإطار الزمني"
+    }
+  ],
+  "reach_title": {
+    "en": "Reach us",
+    "ar": "تواصل معنا"
+  },
+  "phone_label": {
+    "en": "Phone / WhatsApp",
+    "ar": "تليفون / واتساب"
+  },
+  "email_label": {
+    "en": "Email",
+    "ar": "البريد الإلكتروني"
+  },
+  "whatsapp_button": {
+    "en": "Message on WhatsApp",
+    "ar": "راسلنا على واتساب"
+  },
+  "email_button": {
+    "en": "Send an email",
+    "ar": "أرسل بريدا إلكترونيا"
+  }
+}

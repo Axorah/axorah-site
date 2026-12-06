@@ -1,0 +1,48 @@
+{
+  "title": {
+    "en": "How we work",
+    "ar": "طريقة العمل"
+  },
+  "steps": [
+    {
+      "title": {
+        "en": "Brief",
+        "ar": "الطلب"
+      },
+      "text": {
+        "en": "We listen to how the space is used, what you like and what the room needs to do.",
+        "ar": "نستمع إلى طريقة استخدام المساحة وما تفضله وما المطلوب من الغرفة."
+      }
+    },
+    {
+      "title": {
+        "en": "Concept",
+        "ar": "الفكرة"
+      },
+      "text": {
+        "en": "Layout, mood and a material direction, shared as a clear concept.",
+        "ar": "توزيع وأجواء عامة واتجاه للخامات، نعرضها كفكرة واضحة."
+      }
+    },
+    {
+      "title": {
+        "en": "Visualise",
+        "ar": "التصور"
+      },
+      "text": {
+        "en": "The room built in 3D so you can see it before anything is decided.",
+        "ar": "نبني الغرفة بتقنية ثلاثية الأبعاد لتراها قبل اتخاذ أي قرار."
+      }
+    },
+    {
+      "title": {
+        "en": "Refine",
+        "ar": "التعديل"
+      },
+      "text": {
+        "en": "We adjust the details with you and prepare the final boards and drawings.",
+        "ar": "نعدّل التفاصيل معك ونجهز اللوحات والرسومات النهائية."
+      }
+    }
+  ]
+}

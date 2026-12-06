@@ -1,0 +1,72 @@
+{
+  "services": [
+    {
+      "title": {
+        "en": "Interior design",
+        "ar": "التصميم الداخلي"
+      },
+      "text": {
+        "en": "Layouts, finishes, lighting and furniture direction for homes and commercial spaces.",
+        "ar": "توزيع وتشطيبات وإضاءة واتجاه للأثاث للبيوت والمساحات التجارية."
+      },
+      "items": [
+        {
+          "en": "Space planning",
+          "ar": "تخطيط المساحة"
+        },
+        {
+          "en": "Material and finish selection",
+          "ar": "اختيار الخامات والتشطيبات"
+        },
+        {
+          "en": "Lighting concept",
+          "ar": "فكرة الإضاءة"
+        },
+        {
+          "en": "Material boards",
+          "ar": "لوحات الخامات"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Architectural design",
+        "ar": "التصميم المعماري"
+      },
+      "text": {
+        "en": "Early design thinking for how a building or space is organised and shaped.",
+        "ar": "تفكير تصميمي مبكر في تنظيم المبنى أو المساحة وشكلها."
+      },
+      "items": [
+        {
+          "en": "Concept development",
+          "ar": "تطوير الفكرة"
+        },
+        {
+          "en": "Plans and layouts",
+          "ar": "المخططات والتوزيع"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "3D visualisation",
+        "ar": "التصور ثلاثي الأبعاد"
+      },
+      "text": {
+        "en": "Realistic renders that show a design clearly before it is built.",
+        "ar": "صور واقعية توضح التصميم بشكل كامل قبل تنفيذه."
+      },
+      "items": [
+        {
+          "en": "Interior renders",
+          "ar": "تصورات للمساحات الداخلية"
+        },
+        {
+          "en": "Presentation covers and boards",
+          "ar": "أغلفة ولوحات العرض"
+        }
+      ]
+    }
+  ]
+}
