@@ -95,11 +95,45 @@ function page(path) {
   return home();
 }
 
+// Entrance motion: blocks fade and rise once as they scroll into view, and the
+// hero backdrop settles from a hair-larger scale. One observer per render, and
+// nothing at all when the visitor has asked their device for reduced motion.
+// The reveal class is only ever added from here, so if this code never runs the
+// page simply shows everything, statically.
+let revealObserver = null;
+
+function applyMotion() {
+  if (revealObserver) { revealObserver.disconnect(); revealObserver = null; }
+  const main = document.querySelector('main');
+  if (!main) return;
+  const blocks = [...main.children].filter((el) => el.tagName === 'SECTION' && !el.classList.contains('ax-hero'));
+  const footer = document.querySelector('.ax-footer');
+  if (footer) blocks.push(footer);
+  if (!blocks.length) return;
+
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) {
+    blocks.forEach((el) => el.classList.add('ax-reveal', 'is-in'));
+    return;
+  }
+
+  revealObserver = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      e.target.classList.add('is-in');
+      revealObserver.unobserve(e.target);
+    }
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+
+  for (const el of blocks) { el.classList.add('ax-reveal'); revealObserver.observe(el); }
+}
+
 function render() {
   const path = location.pathname.replace(/\/+$/, '') || '/';
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   document.getElementById('root').innerHTML = `<div class="ax-root" lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}">${header(path)}<main>${page(path)}</main>${footer()}</div>`;
+  applyMotion();
 }
 
 document.addEventListener('click', (e) => {
